@@ -1,0 +1,43 @@
+<div class="container mt-5">
+
+    <div class="card p-4 shadow">
+
+        <h2 class="text-center mb-4">
+            Angular Signals Demo
+        </h2>
+
+        <h4>X Value : {{ x() }}</h4>
+
+        <button class="btn btn-primary me-2" (click)="increaseX()">
+            Increase X
+        </button>
+
+        <button class="btn btn-danger" (click)="decreaseX()">
+            Decrease X
+        </button>
+
+        <hr>
+
+        <h4>Y Value : {{ y() }}</h4>
+
+        <button class="btn btn-success me-2" (click)="increaseY()">
+            Increase Y
+        </button>
+
+        <button class="btn btn-warning" (click)="decreaseY()">
+            Decrease Y
+        </button>
+
+        <hr>
+
+        <h3>
+            Sum = {{ sum() }}
+        </h3>
+
+        <button class="btn btn-dark mt-3" (click)="reset()">
+            Reset
+        </button>
+
+    </div>
+
+</div>

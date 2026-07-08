@@ -1,0 +1,9 @@
+<p>todolist works!</p>
+<input type="text" [(ngModel)]="task" placeholder="Enter your task">
+
+<button (click)="addTodo()">Add Todos</button>
+@for ( todo of todos; track todo.id) {
+<p>{{todo.id}} - {{todo.task}}</p>
+<button (click)="deleteTodo(todo.id)"></button>
+}
+<p>{{task}}</p>
